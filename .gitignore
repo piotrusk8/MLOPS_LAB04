@@ -1,0 +1,12 @@
+@"
+.env
+.venv/
+__pycache__/
+data/
+*.pyc
+*.tar
+filtered_images.csv
+.ipynb_checkpoints/
+.idea/
+volumes/
+"@ | Set-Content -Encoding UTF8 .gitignore
